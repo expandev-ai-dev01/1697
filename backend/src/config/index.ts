@@ -31,4 +31,9 @@ export const config = {
       idleTimeoutMillis: 30000,
     },
   },
+  jwt: {
+    secret: process.env.JWT_SECRET || 'default_secret',
+    expiresIn: process.env.JWT_EXPIRES_IN || '2h',
+    rememberExpiresIn: process.env.JWT_REMEMBER_EXPIRES_IN || '30d',
+  },
 };
